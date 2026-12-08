@@ -1,0 +1,10 @@
+*.wbpj
+*_files/
+.*_files.backup/
+__pycache__/
+*.pyc
+~$*
+Thumbs.db
+desktop.ini
+cleanup-fluent-*.bat
+PROJECT_LOG.md
